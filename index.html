@@ -152,6 +152,14 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
 .project{display:grid;grid-template-rows:auto 1fr;gap:20px;min-width:0}
 .project > div:last-child{display:flex;flex-direction:column;align-items:flex-start}
 .project :is(.art,.project-cover){aspect-ratio:16/9}
+.project-cover.contain-cover img{position:absolute;inset:0;object-fit:contain;object-position:center}
+.robot-cover img{object-position:center 46%}
+.project-media-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 0}
+.project-dialog .project-media-gallery figure{display:grid;place-items:center;min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.project-dialog .project-media-gallery img{width:100%;max-height:230px;object-fit:contain}
+.project-media-gallery .media-wide{grid-column:1/-1}
+.project-dialog .project-media-gallery .media-wide img{max-height:340px}
+@media(max-width:480px){.project-media-gallery{grid-template-columns:1fr}}
 .project .project-more{margin-top:auto}
 .project .body-text{margin-bottom:12px}
 @media(max-width:640px){.project-grid{grid-template-columns:1fr}}
@@ -662,7 +670,7 @@ footer{padding-bottom:80px}
         </dialog>
 
         <article class="project">
-          <div class="photo project-cover"><img style="object-fit:contain;object-position:center" src="assets/esp32-speaker-front.webp" width="706" height="530" loading="lazy" alt="Front view of the assembled 3D-printed speaker"></div>
+          <div class="photo project-cover contain-cover"><img src="assets/esp32-speaker-front.webp" width="706" height="530" loading="lazy" alt="Front view of the assembled 3D-printed speaker"></div>
           <div>
             <h3 class="sub" style="font-size:1.4rem">ESP32 Speaker</h3>
             <div class="body-text"><p>An ESP32-based speaker project.</p></div>
@@ -674,18 +682,20 @@ footer{padding-bottom:80px}
           <h3 class="sub" id="esp32-amplifier-title">ESP32 Speaker</h3>
           <h4 class="sub">Details</h4>
           <p>I created a speaker by integrating an amplifier circuit with an ESP-32 and 3D printed a custom casing for the electronics.</p>
-          <figure>
-            <img src="assets/esp32-speaker-circuit.webp" width="816" height="590" loading="lazy" alt="Speaker, battery, and amplifier circuit wired together on a breadboard">
-          </figure>
-          <figure>
-            <img src="assets/esp32-speaker-cad.webp" width="656" height="468" loading="lazy" alt="Onshape model of the speaker enclosure">
-          </figure>
-          <figure>
-            <img src="assets/esp32-speaker-waveforms.webp" width="928" height="554" loading="lazy" alt="Amplifier waveforms on the oscilloscope">
-          </figure>
-          <figure>
-            <img src="assets/esp32-speaker-front-back.webp" width="1442" height="518" loading="lazy" alt="Front and back views of the speaker enclosure">
-          </figure>
+          <div class="project-media-gallery">
+            <figure>
+              <img src="assets/esp32-speaker-circuit.webp" width="816" height="590" loading="lazy" alt="Speaker, battery, and amplifier circuit wired together on a breadboard">
+            </figure>
+            <figure>
+              <img src="assets/esp32-speaker-cad.webp" width="656" height="468" loading="lazy" alt="Onshape model of the speaker enclosure">
+            </figure>
+            <figure>
+              <img src="assets/esp32-speaker-waveforms.webp" width="928" height="554" loading="lazy" alt="Amplifier waveforms on the oscilloscope">
+            </figure>
+            <figure class="media-wide">
+              <img src="assets/esp32-speaker-front-back.webp" width="1442" height="518" loading="lazy" alt="Front and back views of the speaker enclosure">
+            </figure>
+          </div>
           <figure>
             <video controls playsinline preload="none" aria-label="ESP32 Speaker demonstration">
               <source src="assets/esp32-speaker-demo.mp4" type="video/mp4">
@@ -701,7 +711,7 @@ footer{padding-bottom:80px}
         </dialog>
 
         <article class="project">
-          <div class="photo project-cover"><img src="assets/line-following-robot-finished.webp" width="340" height="208" loading="lazy" alt="Finished line following robot with its electronics and wheels installed"></div>
+          <div class="photo project-cover robot-cover"><img src="assets/line-following-robot-finished.webp" width="340" height="208" loading="lazy" alt="Finished line following robot with its electronics and wheels installed"></div>
           <div>
             <h3 class="sub" style="font-size:1.4rem">Line Following Robot</h3>
             <div class="body-text"><p>A robotics project focused on following a marked path.</p></div>
@@ -712,11 +722,11 @@ footer{padding-bottom:80px}
           <form method="dialog"><button type="submit" class="btn" autofocus>Close</button></form>
           <h3 class="sub" id="line-following-robot-title">Line Following Robot</h3>
           <h4 class="sub">Details</h4>
-          <p>The project combines line sensing with steering and motor control.</p>
-          <div class="analog-gallery" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px;align-items:start">
-            <figure style="margin:0"><img src="assets/line-following-robot-cad.webp" width="166" height="119" loading="lazy" alt="CAD model of the line following robot"></figure>
-            <figure style="margin:0"><img src="assets/line-following-robot-wiring.webp" width="174" height="223" loading="lazy" alt="Close-up views of the robot’s breadboard wiring"></figure>
-            <figure style="margin:0"><img src="assets/line-following-robot-finished.webp" width="340" height="208" loading="lazy" alt="Finished line following robot with its electronics and wheels installed"></figure>
+          <p>(In progress) I am working with three other group members to create a robot that will follow any given line or track that can vary in length, curvature and path. Using an ESP32, photoresistors, and potentiometers in order to implement this function and calibrate the robot accordingly. The potentiometers are used to create a PID speed controller that can be easily accessible to vary via the custom 3D printed chassis.</p>
+          <div class="project-media-gallery">
+            <figure><img src="assets/line-following-robot-cad.webp" width="166" height="119" loading="lazy" alt="CAD model of the line following robot"></figure>
+            <figure><img src="assets/line-following-robot-wiring.webp" width="174" height="223" loading="lazy" alt="Close-up views of the robot’s breadboard wiring"></figure>
+            <figure class="media-wide"><img src="assets/line-following-robot-finished.webp" width="340" height="208" loading="lazy" alt="Finished line following robot with its electronics and wheels installed"></figure>
           </div>
           <div class="actions" style="margin:18px 0 24px">
             <a class="btn" href="https://sites.google.com/ucsd.edu/ece-005-lab-4/home" target="_blank" rel="noopener">Lab Project Website <span aria-hidden="true">↗</span></a>
