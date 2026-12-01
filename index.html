@@ -126,8 +126,10 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
 .cover .display{font-size:clamp(1.2rem,6.1vw,4.75rem)}
 .band{width:min(100%,480px);aspect-ratio:4/3;margin:clamp(14px,2.2vw,26px) auto}
 .band img{object-position:50% 8%}
-.welcome{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
-.welcome .art{aspect-ratio:16/10}
+.welcome{text-align:center}
+.welcome .display{white-space:normal}
+.welcome .body-text{margin:32px auto 0}
+.welcome .actions{justify-content:center}
 
 /* ---------- ABOUT ---------- */
 .about-top{margin-top:32px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
@@ -176,7 +178,7 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
 
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
-  .welcome,.contact-wrap,.edu{grid-template-columns:1fr}
+  .contact-wrap,.edu{grid-template-columns:1fr}
   .skills{grid-template-columns:repeat(2,1fr)}
   .cols-3{grid-template-columns:1fr}
   .row{grid-template-columns:1fr}
@@ -363,22 +365,15 @@ footer{padding-bottom:80px}
       </div>
     </div>
 
-    <div class="section">
+    <div class="section welcome">
       <h2 class="display">Electrical Engineering Student</h2>
-      <div class="welcome" style="margin-top:38px">
-      <div>
-        <div class="body-text">
-          <h3 class="sub">Hi, I'm Sydney!</h3>
-          <p>I’m currently a 3rd year Electrical Engineering transfer student with a depth in Power Engineering at UC San Diego. I am particularly interested in renewable energy, the EV industry, and developing a clean, reliable energy source to help build a cleaner environment.</p>
-        </div>
-        <div class="actions">
-          <a class="btn solid" href="#projects">View my projects</a>
-          <a class="btn" href="#about">More about me</a>
-        </div>
+      <div class="body-text">
+        <h3 class="sub">Hi, I'm Sydney!</h3>
+        <p>I’m currently a 3rd year Electrical Engineering transfer student with a depth in Power Engineering at UC San Diego. I am particularly interested in renewable energy, the EV industry, and developing a clean, reliable energy source to help build a cleaner environment.</p>
       </div>
-      <div class="art" role="img" aria-label="Line drawing of a circuit board trace">
-        <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid meet"><use href="#art-circuit"/></svg>
-      </div>
+      <div class="actions">
+        <a class="btn solid" href="#projects">View my projects</a>
+        <a class="btn" href="#about">More about me</a>
       </div>
     </div>
 
