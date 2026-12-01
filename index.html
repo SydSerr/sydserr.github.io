@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="navygold">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sydney Serrano | Electrical Engineering Portfolio</title>
 <meta name="description" content="Sydney Serrano is an Electrical Engineering student at UC San Diego building hardware for electronics and robotics systems.">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#0a1428">
 <meta property="og:title" content="Sydney Serrano | Electrical Engineering Portfolio">
 <meta property="og:description" content="Electrical Engineering at UC San Diego. Circuits, digital hardware, robotics and embedded systems.">
 <meta property="og:type" content="website">
@@ -188,32 +188,18 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
 }
 
 /* ---------- Alternate palettes (set with <html data-theme="...">) ---------- */
-:root[data-theme="gunmetal"]{--bg:#07090c;--surface:#0f1318;--gold:#8aa3bd;--accent-hover:#a6bbd0;--on-accent:#06090d;--text:#eef2f6;--muted:#a9b4bf;--line:rgba(214,226,238,.18);--art-panel:#0a0d11;--art-grid:rgba(214,226,238,.05);--art-mute:#a9b4bf}
-:root[data-theme="navy"]{--bg:#0a1428;--surface:#101d3a;--gold:#93abc9;--accent-hover:#b1c4dc;--on-accent:#07122a;--text:#eef2f8;--muted:#a5b3c8;--line:rgba(190,208,232,.2);--art-panel:#0c1830;--art-grid:rgba(190,208,232,.07);--art-mute:#9fb0c8}
-:root[data-theme="steel"]{--bg:#081125;--surface:#0e1b38;--gold:#6f98cc;--accent-hover:#8cb0de;--on-accent:#050d20;--text:#f2f5fa;--muted:#a9b6cb;--line:rgba(160,190,230,.22);--art-panel:#0a1630;--art-grid:rgba(160,190,230,.08);--art-mute:#a3b4cc}
-
+:root[data-theme="white"]{color-scheme:light;--bg:#fff;--surface:#f4f3f0;--gold:#675030;--head:#252525;--accent-hover:#503c22;--on-accent:#fff;--text:#252525;--muted:#55534f;--line:#dcd9d3;--art-panel:#f7f6f3;--art-grid:#e9e6df;--art-mute:#79746a}
+:root[data-theme="white"] .sub:not(.label){color:var(--text)}
+:root[data-theme="white"] .tag{border-color:var(--line)}
+:root[data-theme="white"] .cover .display{text-transform:none}
 :root[data-theme="navygold"]{--bg:#0a1428;--surface:#101d3a;--head:#a3b8d2;--gold:#d3b26b;--accent-hover:#e2c68a;--on-accent:#07122a;--text:#f1f3f7;--muted:#a8b4c7;--line:rgba(190,208,232,.2);--art-panel:#0c1830;--art-grid:rgba(190,208,232,.07);--art-mute:#9fb0c8}
 
-/* ---------- Heading font options (set with <html data-font="...">) ---------- */
-:root[data-font="light"]{--d-wt:600;--k:1.1}
-:root[data-font="manrope"]{--d-fam:'Manrope Self','Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;--d-wt:800;--d-st:100%;--d-ls:-.01em;--k:1.32}
-:root[data-font="serif"]{--d-fam:'Fraunces Self',Georgia,'Times New Roman',serif;--d-wt:600;--d-st:100%;--d-tt:none;--d-ls:-.015em;--d-var:"SOFT" 100;--k:1.7}
+/* Theme picker */
+.theme-picker{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:90;display:flex;gap:4px;padding:5px;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 20px #0002}
+.theme-picker button{padding:8px 12px;border:1px solid transparent;border-radius:4px;color:var(--text);background:transparent;font:700 .75rem var(--font);white-space:nowrap;cursor:pointer}
+.theme-picker button[aria-pressed="true"]{border-color:var(--gold);background:var(--surface)}
+footer{padding-bottom:80px}
 
-/* ---------- THEME PICKER (sample only: delete this block, its HTML and script once you choose) ---------- */
-.theme-picker{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;display:flex;flex-direction:column;gap:2px;align-items:stretch;padding:6px 10px;background:rgba(10,12,16,.92);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);max-width:calc(100vw - 20px);overflow-x:auto}
-.theme-picker .pk-row{display:flex;gap:6px;align-items:center;overflow-x:auto}
-.theme-picker b.aa{font-size:1.15rem;line-height:1;width:30px;text-align:center;color:#fff}
-.theme-picker .pk-row span{width:44px;font:700 .6rem var(--font);letter-spacing:.2em;text-transform:uppercase;color:#cfd4da;padding:0 8px 0 4px;white-space:nowrap}
-.theme-picker button{display:flex;align-items:center;gap:8px;font:700 .68rem var(--font);letter-spacing:.06em;color:#eee;background:transparent;border:1px solid transparent;padding:7px 10px;cursor:pointer;white-space:nowrap}
-.theme-picker button[aria-pressed="true"]{border-color:#fff}
-.theme-picker i{display:inline-block;width:22px;height:22px;border:1px solid rgba(255,255,255,.35);position:relative}
-.theme-picker i::after{content:"";position:absolute;right:0;bottom:0;width:11px;height:11px}
-
-.theme-picker button[data-t="gold"] i{background:#050505}.theme-picker button[data-t="gold"] i::after{background:#c9a24f}
-.theme-picker button[data-t="gunmetal"] i{background:#07090c}.theme-picker button[data-t="gunmetal"] i::after{background:#8aa3bd}
-.theme-picker button[data-t="navy"] i{background:#0a1428}.theme-picker button[data-t="navy"] i::after{background:#93abc9}
-.theme-picker button[data-t="steel"] i{background:#081125}.theme-picker button[data-t="steel"] i::after{background:#6f98cc}
-.theme-picker button[data-t="navygold"] i{background:#0a1428}.theme-picker button[data-t="navygold"] i::after{background:linear-gradient(135deg,#a3b8d2 50%,#d3b26b 50%)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -227,76 +213,6 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
 .project-dialog h4{margin-bottom:8px}
 .project-dialog figure{margin:24px 0 0}
 .project-dialog img,.project-dialog video{display:block;max-width:100%;height:auto}
-@font-face {
-  font-family: 'Archivo Black';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(assets/fonts/archivo-black-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Figtree';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(assets/fonts/figtree-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Barlow Semi Condensed';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(assets/fonts/barlow-semi-condensed-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(assets/fonts/inter-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Geist';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(assets/fonts/geist-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Space Mono';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(assets/fonts/space-mono-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'DM Serif Text';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(assets/fonts/dm-serif-text-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(assets/fonts/dm-sans-picker.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-:root[data-font="archivo"]{--d-fam:'Archivo Black';--d-wt:400;--d-st:125%;--font:'Figtree',system-ui,sans-serif}
-:root[data-font="barlow"]{--d-fam:'Barlow Semi Condensed';--d-wt:700;--d-st:100%;--font:'Inter',system-ui,sans-serif}
-:root[data-font="geist"]{--d-fam:'Geist';--d-wt:800;--d-st:100%;--font:'Geist',system-ui,sans-serif}
-:root[data-font="mono"]{--d-fam:'Space Mono';--d-wt:700;--d-st:100%;--font:'Inter',system-ui,sans-serif}
-:root[data-font="dm-serif"]{--d-fam:'DM Serif Text';--d-wt:400;--d-st:100%;--font:'DM Sans',system-ui,sans-serif}
-:root[data-font="mono"] h2.display{font-size:clamp(.9rem,3vw,2.75rem)}
 @media(max-width:480px){.analog-gallery{grid-template-columns:1fr!important;max-width:320px;margin-left:auto;margin-right:auto}}
 </style>
 </head>
@@ -737,26 +653,9 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
   </div>
 </footer>
 
-<!-- THEME PICKER (sample only) -->
-<div class="theme-picker" role="group" aria-label="Color and font samples">
-  <div class="pk-row">
-    <span>Color</span>
-    <button type="button" data-t="gold" aria-pressed="true"><i></i>1 Gold</button>
-    <button type="button" data-t="gunmetal" aria-pressed="false"><i></i>2 Gunmetal on black</button>
-    <button type="button" data-t="navy" aria-pressed="false"><i></i>3 Navy &amp; gunmetal</button>
-    <button type="button" data-t="steel" aria-pressed="false"><i></i>4 Navy &amp; steel blue</button>
-    <button type="button" data-t="navygold" aria-pressed="false"><i></i>5 Navy, gunmetal &amp; gold touch</button>
-  </div>
-  <div class="pk-row">
-    <span>Font</span>
-    <button type="button" data-f="wide" aria-pressed="true"><b class="aa" style="font-family:var(--display);font-weight:900;font-stretch:125%">Aa</b>Wide &amp; bold</button>
-    <button type="button" data-f="light" aria-pressed="false"><b class="aa" style="font-family:var(--display);font-weight:600;font-stretch:125%">Aa</b>Wide &amp; lighter</button>
-    <button type="button" data-f="archivo" aria-pressed="false"><b class="aa" style="font-family:'Archivo Black';font-weight:400" aria-hidden="true">Aa</b>Archivo Black + Figtree</button>
-    <button type="button" data-f="barlow" aria-pressed="false"><b class="aa" style="font-family:'Barlow Semi Condensed';font-weight:700" aria-hidden="true">Aa</b>Barlow Semi Condensed + Inter</button>
-    <button type="button" data-f="geist" aria-pressed="false"><b class="aa" style="font-family:'Geist';font-weight:800" aria-hidden="true">Aa</b>Geist + Geist</button>
-    <button type="button" data-f="mono" aria-pressed="false"><b class="aa" style="font-family:'Space Mono';font-weight:700" aria-hidden="true">Aa</b>Space Mono + Inter</button>
-    <button type="button" data-f="dm-serif" aria-pressed="false"><b class="aa" style="font-family:'DM Serif Text';font-weight:400" aria-hidden="true">Aa</b>DM Serif Text + DM Sans</button>
-  </div>
+<div class="theme-picker" role="group" aria-label="Website color theme">
+  <button type="button" data-t="white" aria-pressed="false">Pure white</button>
+  <button type="button" data-t="navygold" aria-pressed="true">Navy &amp; gold</button>
 </div>
 
 <script>
@@ -790,27 +689,33 @@ footer .spaced{font-size:.62rem;letter-spacing:.4em}
   route();
 })();
 
-(function(){ /* THEME PICKER (sample only) */
-  var tBtns=document.querySelectorAll('.theme-picker button[data-t]');
-  var fBtns=document.querySelectorAll('.theme-picker button[data-f]');
-  var colors={gold:'#050505',gunmetal:'#07090c',navy:'#0a1428',steel:'#081125',navygold:'#0a1428'};
-  var fonts={wide:1,light:1,archivo:1,barlow:1,geist:1,mono:1,"dm-serif":1};
-  function setT(t){
-    if(t==='gold') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme',t);
-    tBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.t===t ? 'true':'false'); });
-    var m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content',colors[t]);
-    try{ localStorage.setItem('sydney-theme',t); }catch(e){}
+(function(){
+  const buttons = document.querySelectorAll('.theme-picker button');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+
+  function setTheme(theme) {
+    const selected = theme === 'white' ? 'white' : 'navygold';
+    document.documentElement.dataset.theme = selected;
+    themeColor.content = selected === 'white' ? '#ffffff' : '#0a1428';
+    buttons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.t === selected));
+    });
   }
-  function setF(f){
-    if(f==='wide') document.documentElement.removeAttribute('data-font'); else document.documentElement.setAttribute('data-font',f);
-    fBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.f===f ? 'true':'false'); });
-    try{ localStorage.setItem('sydney-font',f); }catch(e){}
+
+  try {
+    setTheme(localStorage.getItem('sydney-theme'));
+  } catch (error) {
+    setTheme('navygold');
   }
-  tBtns.forEach(function(b){ b.addEventListener('click',function(){ setT(b.dataset.t); }); });
-  fBtns.forEach(function(b){ b.addEventListener('click',function(){ setF(b.dataset.f); }); });
-  var st=null, sf=null; try{ st=localStorage.getItem('sydney-theme'); sf=localStorage.getItem('sydney-font'); }catch(e){}
-  if(st && colors[st]) setT(st);
-  if(sf && fonts[sf]) setF(sf);
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      setTheme(button.dataset.t);
+      try {
+        localStorage.setItem('sydney-theme', button.dataset.t);
+      } catch (error) {}
+    });
+  });
 })();
 </script>
 
